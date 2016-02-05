@@ -1,0 +1,19 @@
+## Lưu ý khi chơi game
+- Chọn server ASIA: Click vào icon răng cưa > `Select Server`
+  - Nhớ refer tên `RainPoppy` để được bonus thêm 50 rubies khi lên lvl 20
+- Farm chay lấy 500 rubies mua pack ( hoặc 990 càng tốt )
+- Có pack 990 rubies (mỗi account chỉ dùng 1 lần, sau khi đủ rubies nên tạo 1 con mới cho ăn) sẽ 
+  - Up 1 con lên lvl 80
+  - Clear story của char đó hết map 1 và map 2
+  - 3 con SSS
+  - 1 bộ đồ SSS 60 rất ngon ( tương đương đồ SSS thường 7x )
+- Sau khi up lên 80, đi lại lần lượt các con boss của các map sẽ được rất nhiều rubies ( có thể tới 1k )
+- **Lưu ý là Reward của raid boss tính theo Class, tức nếu 2 con cùng class thì con thứ 2 sẽ không có reward.**
+- Pack 500 rubies cũng có chức năng tương tự ngoại trừ 3 con SSS và bộ đồ SSS 60 ( mua 1 pack 990 rồi thì bộ đồ đó có thể dùng lại trừ vũ khí )
+- Ally SSS chỉ dùng để ép SSS khác từ MAX lên ULTIMATE (+13) ( 5 lần )
+- Ally S thường dùng để ép SSS từ +1 lên +8 ( MAX )
+- Ally SS nên ép max +7 rồi combine 2 con ra 1 con SSS
+- Nên chơi 1 team SSS từ đầu và ép +ULTIMATE luôn chờ `Deify`
+- Các thể loại nên `Deify` http://dbaddiction.wikia.com/wiki/Unreleased_Allies
+  - `Draco Blackaria` ( từ Priest ) con này buff
+  - ... ( theo guide trên )
