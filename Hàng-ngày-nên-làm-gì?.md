@@ -20,6 +20,10 @@ Summon allies cũng nên đợi lúc có giảm giá. Và khi summon allies bằ
 Chỉ nên enhance allies và equipment với rate ~ 25%.
 Ví dụ: SS thì dùng A để enhance. nếu fail nhiều thì bonus fail rate tăng lên, lúc đó switch sang dùng B sao cho tổng rate cũng ~ 25%, dần dần xuống C luôn.
 Gold kiếm lại thì nhanh chứ allies với equipment lâu lắm.
+* Essences để deify allies chỉ drop ở các boss stages chapter 2 và chapter 3 (thường là area 9 mỗi map).
+Light essences cho Draco drop ở 2 cụm map đầu của chapter 2, suggest nên farm ở Spider Vine.
+Dark essences cho Angel drop ở 2 cụm map sau của chapter 2, suggest nên farm ở Thorny Downs.
+Ancient essences cho Boden drop ở cụm map đầu chapter 3.
 * Nên sử dụng formations thích hợp với team mình hiện có.
 Beginner thì suggest nên dùng Noble Chivalry, 2 tankers hút damage cho đỡ fail.
 * Send friend points thường xuyên cho friends.
