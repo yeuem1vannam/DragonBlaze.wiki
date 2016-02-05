@@ -7,4 +7,4 @@
 - Raid Point để mua vé Deus Ragnarok ( vé vào raid con Deus Rag ) có cơ hội farm đồ `U` ( Ultimate, max của game )
 [![https://gyazo.com/227d27acd99bb74451e1ad6fa5ecd511](https://i.gyazo.com/227d27acd99bb74451e1ad6fa5ecd511.png)](https://gyazo.com/227d27acd99bb74451e1ad6fa5ecd511)
 
-- Đủ đồ SSS 80 rồi thì quay lại đi raid thường, theo thứ tự https://gist.github.com/yeuem1vannam/c41acdc9f9c19484d2e0#thứ-tự-đi-boss-farm-reward để kéo lại số rubies bỏ ra ( ngon vãi, 1207 rubies )
+- Đủ đồ SSS 80 rồi thì quay lại đi raid thường, theo thứ tự https://github.com/yeuem1vannam/DragonBlaze/wiki/Th%E1%BB%A9-t%E1%BB%B1-farm-raid-boss-l%E1%BA%A5y-reward-ruby để kéo lại số rubies bỏ ra ( ngon vãi, 1207 rubies )
