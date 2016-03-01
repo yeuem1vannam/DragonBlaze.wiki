@@ -1,6 +1,6 @@
 # Prepare
-- Optional: Change [DEVICE](https://github.com/yeuem1vannam/DragonBlaze/blob/master/LR-v1.0.0.txt#L1) name
-- Required: Change your device to screen size 960x600 120dpi [SCREEN_SIZE](https://github.com/yeuem1vannam/DragonBlaze/blob/master/LR-v1.0.0.txt#L2)
+- Optional: Change [DEVICE](https://github.com/yeuem1vannam/DragonBlaze/blob/master/LR-v1.0.1.txt#L1) name
+- Required: Change your device to screen size 960x600 120dpi [SCREEN_SIZE](https://github.com/yeuem1vannam/DragonBlaze/blob/master/LR-v1.0.1.txt#L2)
 - Required: Copy file to ***/Documents
 - Optional: Turn off all game effects
 
