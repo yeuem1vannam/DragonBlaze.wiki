@@ -9,13 +9,13 @@
 ## [LR v1.x](https://github.com/yeuem1vannam/DragonBlaze/blob/master/LR-v1.0.1.txt)
 - Enter LR mode, choose helpers manually
 - Set
-  - Attach mode: Auto
+  - Attack mode: Auto
   - Summon mode: Auto Call
 - Start scr*pt from start screen of LR
 
 ## [DL v1.x](https://github.com/yeuem1vannam/DragonBlaze/blob/master/DL-v1.0.1.txt)
 - Enter Chapter 2 DL mode
 - Set
-  - Attach mode: Auto
+  - Attack mode: Auto
   - Summon mode: Manual
 - Start scr*pt from start screen of DL
